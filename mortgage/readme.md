@@ -31,7 +31,7 @@ customer analysis, quote payloads, and optional Retell AI calls.
 Run these commands from the repository root:
 
 ```bash
-cd Mortgage-Helper/mortgage
+cd mortgage
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -65,7 +65,7 @@ control; it is listed in `.gitignore`.
 ## Run the app and tunnel together
 
 With the virtual environment activated and `.env` configured, run this from
-the `Mortgage-Helper/mortgage` directory:
+the `mortgage` directory:
 
 ```bash
 bash run.sh
