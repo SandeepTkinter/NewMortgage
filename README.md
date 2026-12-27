@@ -28,6 +28,10 @@ customer analysis, quote payloads, and optional Retell AI calls.
 
 ## Setup
 
+From the mortgage-helper.zip extract the instance folder and attached_assets folder and add it in project root.
+
+Instance folder is db setup.
+
 Run these commands from the repository root:
 
 ```bash
