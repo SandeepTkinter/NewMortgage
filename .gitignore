@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.enc
+*.db
+*.sqlite
+*.sqlite3
+.venv/
+instance/
+attached_assets/
+__pycache__/
+*.pyc
